@@ -24,7 +24,7 @@ Widget tarjeta(String animal, String animals, Color color, Color colorit) {
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         ClipRRect(
-          borderRadius: BorderRadius.circular(10), // Aquí defines qué tan redondeadas quieres las esquinas (a mayor número, más redondo)
+          borderRadius: BorderRadius.circular(12), // Aquí defines qué tan redondeadas quieres las esquinas (a mayor número, más redondo)
           child: Image.asset(
             "assets/images/$animals.jpg",
             width: 130,
